@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Self-Supervised Pretraining and Frequency-Guided Semi-Supervised Learning on a Lightweight Network for Infrared Small Target Detection"
+authors:
+  - family-names: Tian
+    given-names: Yang
+  - family-names: Yang
+    given-names: Bo
+  - family-names: Li
+    given-names: Yaojiang
+  - family-names: Ma
+    given-names: Zixuan
+  - family-names: Chen
+    given-names: Yuhao
+  - family-names: Chen
+    given-names: Yan
+    orcid: "https://orcid.org/0009-0005-9509-2706"
+license: MIT

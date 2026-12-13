@@ -1,0 +1,11 @@
+{
+  "flops_G_256": 3.43,
+  "params_M": 1.111,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gpu_latency_ms": 5.42,
+  "gpu_fps": 184.4,
+  "peak_vram_MB": 32,
+  "cpu_latency_ms": 44.2,
+  "cpu_fps": 22.64,
+  "protocol": "batch=1, 256x256, FP32, warmup 20/5, iters 200/20, thop FLOPs, torch.cuda.max_memory_allocated"
+}

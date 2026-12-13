@@ -1,0 +1,11 @@
+{
+  "ckpt": "../results/v2/ssl10_freq_s42_best.pt",
+  "img_dir": "../../NUDT-SIRST/images",
+  "n_images": 1327,
+  "img_size": 256,
+  "thresh": 0.5,
+  "iou": 0.0358,
+  "f1": 0.0691,
+  "pd": 0.025,
+  "fa": 965
+}

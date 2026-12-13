@@ -1,0 +1,11 @@
+{
+  "ckpt": "../results/v3/ssl30_combo_s43_best.pt",
+  "img_dir": "../../NUDT-SIRST/images",
+  "n_images": 1327,
+  "img_size": 256,
+  "thresh": 0.5,
+  "iou": 0.3246,
+  "f1": 0.4901,
+  "pd": 0.6708,
+  "fa": 3085
+}

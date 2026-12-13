@@ -1,0 +1,191 @@
+{
+  "method": "CPS two-network cross pseudo supervision on LSFNet (no EMA teacher)",
+  "config": {
+    "ratio": 0.3,
+    "epochs": 400,
+    "batch_size": 8,
+    "img_size": 256,
+    "seed": 43,
+    "conf_thresh": 0.5,
+    "consistency_w": 1.0,
+    "out": "../results/v3/cps_s43.json"
+  },
+  "val_best": {
+    "val_iou": 0.7073,
+    "epoch": 71
+  },
+  "test_final": {
+    "iou": 0.611,
+    "miou": 0.6546,
+    "f1": 0.7585,
+    "pd": 0.8818,
+    "fa": 9,
+    "fp_pixels": 651,
+    "fa_pix_rate": 0.0001,
+    "total_targets": 110,
+    "detected": 97,
+    "false_alarms": 9
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "val_iou": 0.0003
+    },
+    {
+      "epoch": 10,
+      "val_iou": 0.1543
+    },
+    {
+      "epoch": 20,
+      "val_iou": 0.6207
+    },
+    {
+      "epoch": 30,
+      "val_iou": 0.6195
+    },
+    {
+      "epoch": 40,
+      "val_iou": 0.6645
+    },
+    {
+      "epoch": 50,
+      "val_iou": 0.6601
+    },
+    {
+      "epoch": 60,
+      "val_iou": 0.6991
+    },
+    {
+      "epoch": 70,
+      "val_iou": 0.6896
+    },
+    {
+      "epoch": 80,
+      "val_iou": 0.6668
+    },
+    {
+      "epoch": 90,
+      "val_iou": 0.6866
+    },
+    {
+      "epoch": 100,
+      "val_iou": 0.6849
+    },
+    {
+      "epoch": 110,
+      "val_iou": 0.6707
+    },
+    {
+      "epoch": 120,
+      "val_iou": 0.6662
+    },
+    {
+      "epoch": 130,
+      "val_iou": 0.6821
+    },
+    {
+      "epoch": 140,
+      "val_iou": 0.6714
+    },
+    {
+      "epoch": 150,
+      "val_iou": 0.6497
+    },
+    {
+      "epoch": 160,
+      "val_iou": 0.6438
+    },
+    {
+      "epoch": 170,
+      "val_iou": 0.6768
+    },
+    {
+      "epoch": 180,
+      "val_iou": 0.6677
+    },
+    {
+      "epoch": 190,
+      "val_iou": 0.6676
+    },
+    {
+      "epoch": 200,
+      "val_iou": 0.6545
+    },
+    {
+      "epoch": 210,
+      "val_iou": 0.6658
+    },
+    {
+      "epoch": 220,
+      "val_iou": 0.6458
+    },
+    {
+      "epoch": 230,
+      "val_iou": 0.6738
+    },
+    {
+      "epoch": 240,
+      "val_iou": 0.6714
+    },
+    {
+      "epoch": 250,
+      "val_iou": 0.6735
+    },
+    {
+      "epoch": 260,
+      "val_iou": 0.6783
+    },
+    {
+      "epoch": 270,
+      "val_iou": 0.6502
+    },
+    {
+      "epoch": 280,
+      "val_iou": 0.6569
+    },
+    {
+      "epoch": 290,
+      "val_iou": 0.6627
+    },
+    {
+      "epoch": 300,
+      "val_iou": 0.6432
+    },
+    {
+      "epoch": 310,
+      "val_iou": 0.6164
+    },
+    {
+      "epoch": 320,
+      "val_iou": 0.6647
+    },
+    {
+      "epoch": 330,
+      "val_iou": 0.6621
+    },
+    {
+      "epoch": 340,
+      "val_iou": 0.6739
+    },
+    {
+      "epoch": 350,
+      "val_iou": 0.6603
+    },
+    {
+      "epoch": 360,
+      "val_iou": 0.6545
+    },
+    {
+      "epoch": 370,
+      "val_iou": 0.6523
+    },
+    {
+      "epoch": 380,
+      "val_iou": 0.6595
+    },
+    {
+      "epoch": 390,
+      "val_iou": 0.649
+    }
+  ]
+}

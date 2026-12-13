@@ -1,0 +1,11 @@
+{
+  "ckpt": "../results/v3/ssl30_combo_s43_best.pt",
+  "img_dir": "../data/IRSTD-1K/images",
+  "n_images": 201,
+  "img_size": 512,
+  "thresh": 0.5,
+  "iou": 0.3361,
+  "f1": 0.5031,
+  "pd": 0.8241,
+  "fa": 966
+}

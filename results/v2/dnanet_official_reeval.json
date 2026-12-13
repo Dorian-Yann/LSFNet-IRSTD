@@ -1,0 +1,8 @@
+{
+  "model": "DNANet (official pretrained weights, YeRen123455 repo)",
+  "params_M": 4.70,
+  "eval_protocol": "our dual metrics on official SIRST test split (86 images, 256x256)",
+  "note": "official checkpoint trained with the authors' own 50_50 split; re-evaluated here under our protocol for same-protocol reference, not their published number",
+  "micro_iou": 0.4741, "miou": 0.5110, "f1": 0.6433,
+  "pd": 0.6636, "fa": 28, "fa_pix": 70.4
+}
