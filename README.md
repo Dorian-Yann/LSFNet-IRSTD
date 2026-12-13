@@ -1,5 +1,7 @@
 # Reproduction Package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25158202.svg)](https://doi.org/10.5281/zenodo.25158202)
+
 **Self-Supervised Pretraining and Frequency-Guided Semi-Supervised Learning on a
 Lightweight Network for Infrared Small Target Detection**
 
